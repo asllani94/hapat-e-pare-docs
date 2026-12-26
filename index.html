@@ -28,7 +28,7 @@
       text-align: center;
     }
     header h1 { font-size: 34px; margin-bottom: 8px; letter-spacing: -0.02em; }
-    header p { opacity: 0.92; font-size: 16px; max-width: 560px; margin: 0 auto; }
+    header p { opacity: 0.92; font-size: 16px; max-width: 580px; margin: 0 auto; }
     main { max-width: 780px; margin: 30px auto 60px; padding: 0 20px; }
     .card {
       background: var(--card);
@@ -37,8 +37,20 @@
       padding: 28px;
       margin-bottom: 20px;
     }
+    .badge {
+      display: inline-block;
+      background: #f4ebe0;
+      color: var(--primary-dark);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
     h2 { font-size: 20px; color: var(--primary-dark); margin: 20px 0 8px; }
-    h2:first-child { margin-top: 0; }
+    h2:first-of-type { margin-top: 4px; }
     p, li { color: var(--muted); font-size: 15px; margin-bottom: 10px; }
     ul { padding-left: 20px; margin-bottom: 12px; }
     a { color: var(--primary-dark); font-weight: 600; }
@@ -53,22 +65,38 @@
 
   <main>
     <section class="card">
-      <h2>Mbështetje / Support</h2>
-      <p>Keni pyetje, sugjerime apo nevojë për ndihmë me aplikacionin <strong>Hapat e parë</strong>?</p>
-      <p>Need help with <strong>Hapat e parë</strong>, restoring a purchase, or sharing feedback?</p>
+      <span class="badge">English</span>
+      <h2>Support</h2>
+      <p>Need help with <strong>Hapat e parë</strong>, restoring a purchase, or sharing feedback? We're happy to help.</p>
       <p>Email: <a href="mailto:asllani94@gmail.com">asllani94@gmail.com</a></p>
 
-      <h2>Pyetje të shpeshta / FAQ</h2>
+      <h2>Frequently Asked Questions</h2>
       <ul>
-        <li><strong>Si hapet menyja e prindërve? / How do I open the Parents menu?</strong><br />Mbani të shtypur për 3 sekonda butonin <em>Hapat · Prindërit</em> lart majtas dhe zgjidhni shumëzimin. / Press and hold the top-left <em>Hapat · Prindërit</em> button for 3 seconds and solve the multiplication check.</li>
-        <li><strong>Si rikthej blerjen në një pajisje tjetër? / How do I restore my purchase?</strong><br />Hapni menynë e prindërve › <em>Rikthe blerjet / Restore purchases</em>. Family Sharing është i aktivizuar.</li>
-        <li><strong>Privatësia / Privacy</strong><br />Lexoni <a href="privacy.html">Politikën e Privatësisë / Privacy Policy</a>.</li>
+        <li><strong>How do I open the Parents menu?</strong><br />Press and hold the top-left <em>Hapat · Prindërit</em> button for 3 seconds, then solve the short multiplication check.</li>
+        <li><strong>How do I restore my Full Version purchase on another device?</strong><br />Open the Parents menu › <em>Restore purchases</em>. Family Sharing is enabled, so one purchase works across your family's devices.</li>
+        <li><strong>Can I record my own voice or add family photos?</strong><br />Yes — open the Parents menu › <em>Family voice</em> or <em>Family photos</em>. Everything stays privately on your device.</li>
+        <li><strong>Privacy Policy</strong><br />Read our <a href="privacy.html">Privacy Policy</a>.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <span class="badge">Shqip</span>
+      <h2>Mbështetje</h2>
+      <p>Keni pyetje, sugjerime apo nevojë për ndihmë me aplikacionin <strong>Hapat e parë</strong>? Na shkruani kurdo.</p>
+      <p>Email: <a href="mailto:asllani94@gmail.com">asllani94@gmail.com</a></p>
+
+      <h2>Pyetje të shpeshta</h2>
+      <ul>
+        <li><strong>Si hapet menyja e prindërve?</strong><br />Mbani të shtypur për 3 sekonda butonin <em>Hapat · Prindërit</em> lart majtas dhe zgjidhni shumëzimin e shkurtër.</li>
+        <li><strong>Si e rikthej blerjen në një pajisje tjetër?</strong><br />Hapni menynë e prindërve › <em>Rikthe blerjet</em>. Family Sharing është i aktivizuar, ndaj një blerje vlen për gjithë familjen.</li>
+        <li><strong>A mund të regjistroj zërin tim ose të shtoj foto familjare?</strong><br />Po — hapni menynë e prindërve › <em>Zëri i familjes</em> ose <em>Fotot e familjes</em>. Gjithçka ruhet vetëm lokalisht në pajisjen tuaj.</li>
+        <li><strong>Politika e Privatësisë</strong><br />Lexoni <a href="privacy.html">Politikën e Privatësisë</a>.</li>
       </ul>
     </section>
   </main>
 
   <footer>
-    &copy; 2026 Hapat e parë · <a href="privacy.html">Privacy Policy</a>
+    &copy; 2026 Hapat e parë · <a href="privacy.html">Politika e Privatësisë / Privacy Policy</a>
   </footer>
 </body>
 </html>
